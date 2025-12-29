@@ -1,3 +1,3 @@
-module CheckingTask
+module github.com/Shagarbek/CheckingTask/CourseRegistry
 
-go 1.25
+go 1.21
